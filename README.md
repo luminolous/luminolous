@@ -6,24 +6,27 @@
 
 # **hi, Arkananta here** 🐺🌙
 
-Syauqi Nabil T. I study AI engineering at ITS, and almost everything I work on orbits one question that refuses to get smaller:
+Syauqi Nabil T. on paper, and that part is real. I study AI engineering at ITS, and almost everything I work on orbits one question that refuses to get smaller:
 
 ### _what did this network actually learn?_ 🔍
 
 ## 🌌 **field notes**
 
-<!-- prettier-ignore-start -->
-| Topic | Details |
-|---|---|
-| 📍 **Base** | Surabaya, Indonesia |
-| 🎓 **Studying** | AI Engineering at Institut Teknologi Sepuluh Nopember (ITS) |
-| 🧠 **Focus** | representation learning · generative modeling · signal decoding · computational neuroscience · neuro-robotics |
-| 📚 **Reading** | self-supervised learning, world models, neurotechnology, agentic AI, language models |
-| 🧰 **Tools** | Python, PyTorch, Transformers, Diffusers, Unsloth, OpenCV, ROS, MuJoCo, Next.js, FastAPI |
-| 📫 **Status** | open to research collaborations |
-<!-- prettier-ignore-end -->
+<table width="100%">
+<thead>
+<tr><th align="left" width="140">Topic</th><th align="left">Details</th></tr>
+</thead>
+<tbody>
+<tr><td><b>📍 Base</b></td><td>Surabaya, Indonesia (WIB, UTC+7)</td></tr>
+<tr><td><b>🎓 Studying</b></td><td>AI Engineering @ Institut Teknologi Sepuluh Nopember (ITS)</td></tr>
+<tr><td><b>🧠 Focus</b></td><td>representation learning · generative modeling · signal decoding · computational neuroscience · neuro-robotics</td></tr>
+<tr><td><b>📚 Reading</b></td><td>self-supervised learning, world models, neurotechnology, agentic AI, language models</td></tr>
+<tr><td><b>🧰 Tools</b></td><td>Python, PyTorch, Transformers, Diffusers, Unsloth, OpenCV, ROS, MuJoCo, Next.js, FastAPI</td></tr>
+<tr><td><b>📫 Status</b></td><td>open to research collaborations</td></tr>
+</tbody>
+</table>
 
-<img src="public/pixel/divider.svg" width="720" alt="">
+<img src="public/pixel/divider.svg" width="100%" alt="">
 
 ## 🔬 **open questions**
 
