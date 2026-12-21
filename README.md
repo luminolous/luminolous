@@ -6,7 +6,7 @@
 
 # **hi, Arkananta here** 🐺🌙
 
-Syauqi Nabil T. on paper, and that part is real. I study AI engineering at ITS, and almost everything I work on orbits one question that refuses to get smaller:
+Syauqi Nabil T. I study AI engineering at ITS, and almost everything I work on orbits one question that refuses to get smaller:
 
 ### _what did this network actually learn?_ 🔍
 
